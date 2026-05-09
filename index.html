@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agricultural Information Hub</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+            <a class="navbar-brand" href="#">AgriHub</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#guides">Guides</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#crops">Crops</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pest">Pest Control</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Empowering Farmers with Knowledge</h1>
+            <p>The Agricultural Information Hub provides guides, crop info, and pest solutions.</p>
+            <a href="#guides" class="btn btn-light">Explore</a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-5">
+        <div class="container text-center">
+            <h2>Our Services</h2>
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/Organic-Farming-Certification-1024x538.png">
+                        <div class="card-body">
+                            <h5>Farming Guides</h5>
+                            <p>Learn modern and traditional farming methods.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+                        <div class="card-body">
+                            <h5>Crop Details</h5>
+                            <p>Get detailed information about crops.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1582284540020-8acbe03f4924">
+                        <div class="card-body">
+                            <h5>Pest Control</h5>
+                            <p>Effective pest control strategies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Farming Guides -->
+    <section id="guides" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Farming Guides</h2>
+
+            <!-- FILTERS -->
+            <div class="row mb-4">
+
+                <!-- Crop Type -->
+                <div class="col-md-4 mb-2">
+                    <select class="form-select" id="cropFilter">
+                        <option value="all">All Crop Types</option>
+                        <option value="rice">Rice</option>
+                        <option value="potato">Potato</option>
+                        <option value="vegetable">Vegetables</option>
+                    </select>
+                </div>
+
+                <!-- Season -->
+                <div class="col-md-4 mb-2">
+                    <select class="form-select" id="seasonFilter">
+                        <option value="all">All Seasons</option>
+                        <option value="summer">Summer</option>
+                        <option value="winter">Winter</option>
+                    </select>
+                </div>
+
+                <!-- Method -->
+                <div class="col-md-4 mb-2">
+                    <select class="form-select" id="methodFilter">
+                        <option value="all">All Methods</option>
+                        <option value="organic">Organic</option>
+                        <option value="modern">Modern</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- GUIDES -->
+            <div class="row" id="guideContainer">
+
+                <!-- Rice -->
+                <div class="col-md-4 mb-4 guide-item rice summer modern">
+                    <div class="card h-100">
+                        <img src="images/360_F_1816871966_dMWWFYAWIuum1Hm3NDslg74l7wEaYiyY.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Rice Farming</h5>
+                            <p>Summer crop with modern cultivation techniques.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Potato -->
+                <div class="col-md-4 mb-4 guide-item potato winter organic">
+                    <div class="card h-100">
+                        <img src="images/potato.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Potato Farming</h5>
+                            <p>Winter crop using organic methods.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vegetables -->
+                <div class="col-md-4 mb-4 guide-item vegetable winter organic">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Vegetable Farming</h5>
+                            <p>Organic vegetable farming for winter season.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- ================= CROP DETAILS SECTION ================= -->
+    <section id="crops" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Crop Details</h2>
+
+            <!-- ================= TABS ================= -->
+            <ul class="nav nav-tabs justify-content-center mb-4">
+                <li class="nav-item">
+                    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#all">All</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#grains">Grains</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#fruits">Fruits</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#vegetables">Vegetables</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#cash">Cash Crops</button>
+                </li>
+            </ul>
+
+            <!-- ================= TAB CONTENT ================= -->
+            <div class="tab-content">
+
+                <!-- ================= ALL ================= -->
+                <div class="tab-pane fade show active" id="all">
+                    <div class="row">
+
+                        <!-- Rice -->
+                        <div class="col-md-3 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="images/360_F_1816871966_dMWWFYAWIuum1Hm3NDslg74l7wEaYiyY.jpg"
+                                    class="card-img-top">
+                                <div class="card-body text-center">
+                                    <h5>Rice</h5>
+                                    <p>Staple grain crop.</p>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#riceModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mango -->
+                        <div class="col-md-3 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba"
+                                    class="card-img-top">
+                                <div class="card-body text-center">
+                                    <h5>Mango</h5>
+                                    <p>Rich tropical fruit.</p>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#mangoModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Carrot -->
+                        <div class="col-md-3 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="images/carrot.jpg"
+                                    class="card-img-top">
+                                <div class="card-body text-center">
+                                    <h5>Carrot</h5>
+                                    <p>Vitamin rich vegetable.</p>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#carrotModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Jute -->
+                        <div class="col-md-3 mb-4">
+                            <div class="card h-100 shadow-sm">
+                                <img src="https://images.unsplash.com/photo-1600788907416-456578634209"
+                                    class="card-img-top">
+                                <div class="card-body text-center">
+                                    <h5>Jute</h5>
+                                    <p>Cash crop for industry.</p>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#juteModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ================= GRAINS ================= -->
+                <div class="tab-pane fade" id="grains">
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm text-center">
+                                <img src="images/360_F_1816871966_dMWWFYAWIuum1Hm3NDslg74l7wEaYiyY.jpg"
+                                    class="card-img-top">
+                                <div class="card-body">
+                                    <h5>Rice</h5>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#riceModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= FRUITS ================= -->
+                <div class="tab-pane fade" id="fruits">
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm text-center">
+                                <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba"
+                                    class="card-img-top">
+                                <div class="card-body">
+                                    <h5>Mango</h5>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#mangoModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= VEGETABLES ================= -->
+                <div class="tab-pane fade" id="vegetables">
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm text-center">
+                                <img src="images/carrot.jpg"
+                                    class="card-img-top">
+                                <div class="card-body">
+                                    <h5>Carrot</h5>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#carrotModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= CASH CROPS ================= -->
+                <div class="tab-pane fade" id="cash">
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 shadow-sm text-center">
+                                <img src="https://images.unsplash.com/photo-1600788907416-456578634209"
+                                    class="card-img-top">
+                                <div class="card-body">
+                                    <h5>Jute</h5>
+                                    <button class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#juteModal">View</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODALS ================= -->
+
+    <!-- Rice -->
+    <div class="modal fade" id="riceModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content p-3">
+                <h5>Rice Details</h5>
+                <p><strong>Soil:</strong> Clay / Loamy</p>
+                <p><strong>Harvest:</strong> 3–6 months</p>
+                <p><strong>Nutrition:</strong> Carbohydrates</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mango -->
+    <div class="modal fade" id="mangoModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content p-3">
+                <h5>Mango Details</h5>
+                <p><strong>Soil:</strong> Well-drained</p>
+                <p><strong>Nutrition:</strong> Vitamins A & C</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carrot -->
+    <div class="modal fade" id="carrotModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content p-3">
+                <h5>Carrot Details</h5>
+                <p><strong>Soil:</strong> Sandy soil</p>
+                <p><strong>Nutrition:</strong> Vitamin A</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jute -->
+    <div class="modal fade" id="juteModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content p-3">
+                <h5>Jute Details</h5>
+                <p><strong>Soil:</strong> Alluvial soil</p>
+                <p><strong>Uses:</strong> Rope, bags, textiles</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    <!-- ================= PEST CONTROL SECTION ================= -->
+    <section id="pest" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Pest Control Strategies</h2>
+
+            <!-- IPM Intro -->
+            <p class="text-center mb-5">
+                Integrated Pest Management (IPM) is an eco-friendly approach that combines chemical,
+                biological, and organic methods to control pests effectively while minimizing harm
+                to the environment.
+            </p>
+
+            <!-- CONTROL TYPES -->
+            <div class="row text-center">
+
+                <!-- Chemical -->
+                <div class="col-md-4 mb-4">
+                    <div class="card pest-card h-100 border-danger">
+                        <div class="card-body">
+                            <i class="bi bi-bug-fill text-danger fs-1"></i>
+                            <h5 class="mt-3">Chemical Control</h5>
+                            <p>Use of pesticides and insecticides for quick and effective pest elimination.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Biological -->
+                <div class="col-md-4 mb-4">
+                    <div class="card pest-card h-100 border-primary">
+                        <div class="card-body">
+                            <i class="bi bi-globe2 text-primary fs-1"></i>
+                            <h5 class="mt-3">Biological Control</h5>
+                            <p>Use of natural predators like ladybugs and parasites to control pests.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organic -->
+                <div class="col-md-4 mb-4">
+                    <div class="card pest-card h-100 border-success">
+                        <div class="card-body">
+                            <i class="bi bi-flower1 text-success fs-1"></i>
+                            <h5 class="mt-3">Organic Remedies</h5>
+                            <p>Natural solutions like neem oil and garlic spray for eco-friendly pest control.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Example -->
+            <div class="mt-5">
+                <h4 class="text-center mb-3">Example: Rice Pest Control</h4>
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <p><strong>Symptoms:</strong> Yellow leaves, damaged crops</p>
+                        <p><strong>Solution:</strong> Use organic pesticides and monitor fields regularly</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordion -->
+            <div class="accordion mt-5" id="pestAccordion">
+
+                <!-- Monitoring -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#monitor">
+                            Monitoring & Early Detection
+                        </button>
+                    </h2>
+                    <div id="monitor" class="accordion-collapse collapse show">
+                        <div class="accordion-body">
+                            <ul>
+                                <li>Regularly inspect crops</li>
+                                <li>Check leaves for pest damage</li>
+                                <li>Use traps for early detection</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Treatment -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                            data-bs-target="#treatment">
+                            Effective Treatment Tips
+                        </button>
+                    </h2>
+                    <div id="treatment" class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                            <ul>
+                                <li>Use the correct pesticide</li>
+                                <li>Apply at the right time</li>
+                                <li>Avoid overuse of chemicals</li>
+                                <li>Prefer eco-friendly solutions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-3">Contact Us</h2>
+            <p class="text-center mb-5">
+                Get in touch with agricultural experts for advice, support, or additional information.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- FORM -->
+                <div class="col-md-7">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+
+                            <form id="contactForm">
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Name *</label>
+                                        <input type="text" id="name" class="form-control" placeholder="Your Name">
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Email *</label>
+                                        <input type="email" id="email" class="form-control" placeholder="Your Email">
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Subject / Expertise *</label>
+                                    <input type="text" id="subject" class="form-control"
+                                        placeholder="e.g. Crop Disease, Farming Advice">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Message *</label>
+                                    <textarea id="message" class="form-control" rows="5"
+                                        placeholder="Write your message..."></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Attach File (Optional)</label>
+                                    <input type="file" class="form-control">
+                                </div>
+
+                                <button type="submit" class="btn btn-success w-100">
+                                    Send Message
+                                </button>
+
+                                <!-- SUCCESS MESSAGE -->
+                                <div id="successMsg" class="alert alert-success mt-3 d-none">
+                                    Message sent successfully!
+                                </div>
+
+                                <!-- ERROR MESSAGE -->
+                                <div id="errorMsg" class="alert alert-danger mt-3 d-none">
+                                    Please fill all required fields correctly.
+                                </div>
+
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTACT INFO -->
+                <div class="col-md-5">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+
+                            <h5>Contact Information</h5>
+                            <hr>
+
+                            <p>📧 Email: support@agrihub.com</p>
+                            <p>📞 Phone: +880 123456789</p>
+                            <p>📍 Location: Agricultural Extension Office</p>
+
+                            <hr>
+
+                            <h6>Working Hours</h6>
+                            <p>Sat - Thu: 9:00 AM - 5:00 PM</p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-success text-white text-center p-3">
+        <p>© 2024 Agricultural Information Hub</p>
+    </footer>
+
+
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

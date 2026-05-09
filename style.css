@@ -1,0 +1,34 @@
+.hero {
+            background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef') no-repeat center;
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+
+
+/* crop section  */
+
+.crop-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+.crop-card:hover img {
+    transform: scale(1.05);
+}
+
+
+        /* pest card section  */
+.pest-card {
+  transition: 0.3s;
+}
+.pest-card:hover {
+  transform: translateY(-5px);
+}
